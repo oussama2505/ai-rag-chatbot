@@ -1,0 +1,38 @@
+# Artificial Intelligence Overview
+
+Artificial Intelligence (AI) is a field of computer science that aims to create machines capable of intelligent behavior. AI systems can perform tasks that typically require human intelligence, such as:
+
+- Visual perception and recognition
+- Speech recognition and generation
+- Decision-making and problem-solving
+- Learning from experience
+- Natural language understanding
+
+## History of AI
+
+The term "Artificial Intelligence" was coined by John McCarthy in 1956 at the Dartmouth Conference. Since then, AI has gone through several "winters" and "springs" of development.
+
+Key milestones include:
+- 1950s-1960s: Early AI programs like the General Problem Solver
+- 1980s: Expert systems boom
+- 1990s: Machine learning renaissance
+- 2010s: Deep learning revolution
+- 2020s: Large language models and AGI research
+
+## Types of AI
+
+### Narrow AI (Weak AI)
+Designed for specific tasks, such as:
+- Chess playing (Deep Blue)
+- Image recognition (computer vision)
+- Language translation
+- Recommendation systems
+
+### General AI (Strong AI)
+Hypothetical AI with human-like intelligence across all domains. This remains a goal for future research.
+
+### Machine Learning
+A subset of AI that enables computers to learn without being explicitly programmed. Types include:
+- Supervised learning
+- Unsupervised learning
+- Reinforcement learning

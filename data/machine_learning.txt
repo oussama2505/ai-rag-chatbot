@@ -1,0 +1,66 @@
+# Machine Learning Fundamentals
+
+Machine Learning (ML) is a subset of artificial intelligence that focuses on algorithms that can learn from data without being explicitly programmed.
+
+## Core Concepts
+
+### Training Data
+The dataset used to teach the algorithm. Quality and quantity of training data directly impact model performance.
+
+### Features
+Individual measurable properties of the data. For example, in a house price prediction model, features might include:
+- Square footage
+- Number of bedrooms
+- Location
+- Age of the house
+
+### Labels
+The target values we want to predict. In supervised learning, each training example has both features and a corresponding label.
+
+### Model
+The mathematical representation learned from the training data. The model is used to make predictions on new, unseen data.
+
+## Learning Paradigms
+
+### Supervised Learning
+The algorithm learns from labeled training data. Examples:
+- Classification (predicting categories)
+- Regression (predicting continuous values)
+
+### Unsupervised Learning
+The algorithm finds patterns in unlabeled data. Examples:
+- Clustering
+- Dimensionality reduction
+- Anomaly detection
+
+### Reinforcement Learning
+The algorithm learns through trial and error, receiving rewards or penalties for actions taken in an environment.
+
+## Common Algorithms
+
+### Linear Regression
+Predicts a continuous output variable based on one or more input features. Assumes a linear relationship between inputs and outputs.
+
+### Decision Trees
+Creates a tree-like model of decisions and their possible consequences. Easy to interpret but can overfit.
+
+### Neural Networks
+Inspired by the human brain, these consist of interconnected nodes (neurons) organized in layers. Deep learning uses neural networks with many layers.
+
+### Support Vector Machines
+Finds the optimal hyperplane that separates different classes in the data with maximum margin.
+
+## Model Evaluation
+
+### Training Accuracy
+How well the model performs on the training data.
+
+### Validation Accuracy
+How well the model performs on unseen validation data.
+
+### Test Accuracy
+Final evaluation on completely unseen test data.
+
+### Overfitting vs Underfitting
+- Overfitting: Model performs well on training data but poorly on new data
+- Underfitting: Model performs poorly on both training and new data
